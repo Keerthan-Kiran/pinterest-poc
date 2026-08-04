@@ -1,0 +1,23 @@
+# Build output
+backend/target/
+frontend/dist/
+frontend/node_modules/
+
+# Connected Pinterest accounts, including live access and refresh tokens. Never commit this.
+backend/data/
+data/
+
+# Local credentials. The bare patterns already match at any depth; the explicit paths are here so
+# it is obvious at a glance that both .env files are covered.
+.env
+.env.local
+backend/.env
+backend/.env.local
+frontend/.env
+frontend/.env.local
+
+# Editor / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
